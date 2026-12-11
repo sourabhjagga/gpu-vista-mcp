@@ -19,7 +19,6 @@ providers, re-read from each provider's own published pages.
 | `list_providers` | Providers with live offers |
 | `list_gpu_models` | GPU model catalogue with spec facts (memory, bandwidth, cores, architecture); filter by `gpu`, `vendor`, `use_case` |
 | `list_offers` | Offers filtered by `provider`, `gpu`, `country`, `location`, `billing`, `max_price`, `min_vram`, `in_stock_only`; optional price `sort` |
-| `get_offer` | One offer by `id`, with every captured field |
 | `get_availability` | Current availability and stock, optionally by provider/GPU |
 | `list_fields` | Every field we have captured from provider pages (optional `group`) |
 
