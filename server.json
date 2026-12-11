@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sourabhjagga/gpu-vista-mcp",
+  "title": "GPU Vista",
+  "description": "Live cloud GPU rental prices and availability from 35+ providers: list offers by GPU, country, price or VRAM, check stock, and browse the GPU model catalogue with spec facts.",
+  "version": "1.0.0",
+  "websiteUrl": "https://gpuvista.com",
+  "repository": {
+    "url": "https://github.com/sourabhjagga/gpu-vista-mcp",
+    "source": "github"
+  },
+  "packages": [],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.gpuvista.com/mcp/gpuvista"
+    }
+  ]
+}

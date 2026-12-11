@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "gpuvista": {
+      "type": "http",
+      "url": "https://api.gpuvista.com/mcp/gpuvista",
+      "headers": {
+        "Authorization": "Bearer YOUR_KEY"
+      }
+    }
+  }
+}

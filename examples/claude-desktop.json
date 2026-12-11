@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "gpuvista": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://api.gpuvista.com/mcp/gpuvista",
+        "--header",
+        "Authorization: Bearer YOUR_KEY"
+      ]
+    }
+  }
+}
